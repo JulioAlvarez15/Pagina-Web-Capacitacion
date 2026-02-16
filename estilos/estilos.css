@@ -1,0 +1,56 @@
+
+body {
+    background-color: #111827;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+p {
+    text-align: left; /* left | center | right | justify */
+    line-height: 1.6;
+}
+
+.presentacion_div {
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.proyectos_div {
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.formulario_div {
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+    align-items: center;      /* eje cruzado */
+    justify-content: space-between; /* eje principal */
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+    .grid .item {
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
